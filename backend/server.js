@@ -12,7 +12,7 @@ app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 // Import authentication routes
 const authRoutes = require("./routes/authRoutes");
-const itemRoutes = require("./itemRoutesroutes/");
+const itemRoutes = require("./routes/itemRoutes");
 const claimRoutes = require("./routes/claimRoutes");
 const dashboardRoutes = require("./routes/dashboardRoutes");
 const adminRoutes = require("./routes/adminRoutes");
