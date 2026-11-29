@@ -1,4 +1,4 @@
-const User = require("../models/User");
+const User = require("../models/user");
 const protect = require("../middleware/auth");
 const express = require("express");
 const bcrypt = require("bcryptjs");
