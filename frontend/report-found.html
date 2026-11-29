@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Found Item | Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus Lost & Found</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="report-page">
+        <section class="report-form-section">
+            <h1>Report a Found Item</h1>
+            <p>Help someone recover their lost belongings.</p>
+
+            <form id="foundItemForm" enctype="multipart/form-data">
+
+                <label for="name">Item Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                    <option value="">Select category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Books">Books</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea id="description" name="description" required></textarea>
+
+                <label for="location">Where did you find it?</label>
+                <input type="text" id="location" name="location" required>
+
+                <label for="date">Date Found</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="image">Upload Item Photo (Optional)</label>
+                <input
+                    type="file"
+                    id="image"
+                    name="image"
+                    accept="image/jpeg,image/png,image/webp"
+                >
+
+                <img
+                    id="imagePreview"
+                    alt="Selected item preview"
+                    style="display:none; max-width:250px; margin-top:15px;"
+                >
+
+                <input type="hidden" name="type" value="found">
+
+                <button type="submit">Submit Found Item</button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="report.js"></script>
+
+</body>
+</html>

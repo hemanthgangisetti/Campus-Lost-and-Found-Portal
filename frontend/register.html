@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .auth-container {
+            max-width: 430px;
+            margin: 60px auto;
+            padding: 35px;
+            background: #fffaf2;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(80, 45, 25, 0.12);
+        }
+
+        .auth-container h2 {
+            text-align: center;
+            color: #9b563d;
+            margin-bottom: 10px;
+        }
+
+        .auth-container p {
+            text-align: center;
+            color: #765c4d;
+            margin-bottom: 25px;
+        }
+
+        .auth-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #d8b9a5;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        .auth-container button {
+            width: 100%;
+            padding: 13px;
+            background: #a65f43;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .auth-container button:hover {
+            background: #85472f;
+        }
+
+        .auth-container .auth-link {
+            margin-top: 20px;
+        }
+
+        .auth-link a {
+            color: #a65f43;
+            font-weight: bold;
+        }
+
+        #formMessage {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="auth-container">
+        <h2>Create an Account</h2>
+        <p>Register to use the Campus Lost & Found Portal</p>
+
+        <form id="registerForm">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Create a password (minimum 8 characters)"
+                minlength="8"
+                required
+            >
+
+            <button type="submit">Register</button>
+
+            <div id="formMessage"></div>
+        </form>
+
+        <p class="auth-link">
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+        <p class="auth-link">
+            <a href="index.html">Back to Home</a>
+        </p>
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

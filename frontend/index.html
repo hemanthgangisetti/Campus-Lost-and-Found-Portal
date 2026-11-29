@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus Lost & Found</h2>
+
+           
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#items">Browse Items</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="register.html">Register</a></li>
+</ul>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Lost Something on Campus?</h1>
+            <p>Find your lost belongings or help someone recover theirs.</p>
+
+           
+<div class="hero-buttons">
+
+    <a href="report-lost.html" class="hero-btn primary-btn">
+        Report Lost Item
+    </a>
+
+    <a href="report-found.html" class="hero-btn secondary-btn">
+        Report Found Item
+    </a>
+
+</div>
+
+        </section>
+        <section class="recent-section">
+    <div class="recent-heading">
+        <span class="section-tag">CAMPUS UPDATES</span>
+        <h2>Recently Added Items</h2>
+        <p>Take a look at the latest lost and found items on campus.</p>
+    </div>
+
+    <div id="recentItems" class="recent-items">
+        <div class="recent-placeholder">
+            <h3>Discover Recent Items</h3>
+            <p>Recently reported items will appear here.</p>
+        </div>
+    </div>
+</section>
+
+        <section 
+<section id="items" class="items-section">
+
+    <h2>Browse All Lost & Found Items</h2>
+
+    <!-- Search by item name -->
+    <div class="item-filters">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search items by name..."
+        >
+
+        <!-- Filter by type -->
+        <select id="typeFilter">
+            <option value="all">All Items</option>
+            <option value="lost">Lost Items</option>
+            <option value="found">Found Items</option>
+        </select>
+
+        <!-- Filter by category -->
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Books">Books</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Other">Other</option>
+        </select>
+
+    </div>
+
+    <div id="itemsContainer">
+        <p>Loading items...</p>
+    </div>
+
+</section>
+
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About This Portal</h2>
+            <p>
+                A campus platform that connects students who have lost
+                belongings with those who have found them.
+            </p>
+        </section>
+
+
+<section class="hero-section">
+    <div class="hero-content">
+        <span class="hero-tag">CAMPUS LOST & FOUND PORTAL</span>
+
+        <h1>
+            Lost Something?
+            <span>Let's Find It Together.</span>
+        </h1>
+
+        <p>
+            A simple platform to report lost belongings,
+            discover found items and reconnect people
+            with the things that matter.
+        </p>
+
+        <div class="hero-buttons">
+
+    <a href="./report-lost.html" class="hero-btn primary-btn">
+        Report Lost Item
+    </a>
+
+    <a href="./report-found.html" class="hero-btn secondary-btn">
+        Report Found Item
+    </a>
+
+</div>
+        
+    </div>
+
+    <div class="hero-decoration">
+        <div class="decoration-circle"></div>
+        <div class="decoration-card">
+            <span>♡</span>
+            <h3>Lost & Found</h3>
+            <p>Making campus life easier</p>
+        </div>
+    </div>
+
+<a href="#recentItems" class="scroll-indicator">
+    <span>EXPLORE MORE</span>
+    <div class="scroll-arrow">↓</div>
+</a>
+
+</section>
+
+<!-- Statistics Section -->
+<section class="stats-section">
+
+    <div class="stats-heading">
+        <span>OUR CAMPUS COMMUNITY</span>
+        <h2>Making a Difference Together</h2>
+        <p>Helping students reconnect with their belongings.</p>
+    </div>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <div class="stat-icon">📦</div>
+            <h3 id="totalItems">0</h3>
+            <p>Total Items</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">🔍</div>
+            <h3 id="lostItems">0</h3>
+            <p>Lost Items</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">✓</div>
+            <h3 id="foundItems">0</h3>
+            <p>Found Items</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RECENTLY REPORTED ITEMS -->
+
+<section class="recent-items-section">
+
+    <div class="recent-heading">
+        <span class="section-tag">CAMPUS UPDATES</span>
+        <h2>Recently Reported Items</h2>
+        <p>Explore the latest lost and found items reported on campus.</p>
+    </div>
+
+    <div id="recentItemsContainer" class="recent-items-container">
+        <p class="loading-text">Loading recent items...</p>
+    </div>
+
+</section>
+
+
+
+
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Lost & Found Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
