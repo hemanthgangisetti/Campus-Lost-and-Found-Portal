@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://campus-lost-and-found-portal-lnas.onrender.com/api";
 
 document.addEventListener("DOMContentLoaded", loadItemDetails);
 
@@ -58,7 +58,7 @@ function displayItemDetails(item) {
     if (item.image) {
         image.src = item.image.startsWith("http")
             ? item.image
-            : `http://localhost:5000${item.image.startsWith("/") ? "" : "/"}${item.image}`;
+            : `https://campus-lost-and-found-portal-lnas.onrender.com${item.image.startsWith("/") ? "" : "/"}${item.image}`;
     } else {
         image.src =
             "https://placehold.co/600x400/F3E3D5/704B39?text=No+Image";

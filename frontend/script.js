@@ -1,7 +1,7 @@
 
 console.log("Frontend JavaScript is running!");
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://campus-lost-and-found-portal-lnas.onrender.com/api";
 
 let allItems = [];
 
@@ -172,7 +172,7 @@ function getImageUrl(imagePath) {
     if (imagePath && imagePath.trim()) {
         return imagePath.startsWith("http")
             ? imagePath
-            : `http://localhost:5000${imagePath.startsWith("/") ? "" : "/"}${imagePath}`;
+            : `https://campus-lost-and-found-portal-lnas.onrender.com${imagePath.startsWith("/") ? "" : "/"}${imagePath}`;
     }
 
     return "https://placehold.co/400x250/F3E3D5/704B39?text=No+Image";

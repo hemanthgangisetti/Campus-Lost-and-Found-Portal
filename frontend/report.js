@@ -5,7 +5,7 @@ if (!token) {
     alert("Please login first to report an item.");
     window.location.href = "login.html";
 }
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://campus-lost-and-found-portal-lnas.onrender.com/api";
 
 // Get form elements
 const form =
